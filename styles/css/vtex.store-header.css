@@ -20,6 +20,7 @@
 :global(.vtex-flex-layout-0-x-flexRowContent--main-header) {
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
+  background: yellow;
 }
 
 /* add a box-shadow to desktop/mobile header when stuck */
